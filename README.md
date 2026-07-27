@@ -1,22 +1,21 @@
 <img width="1024" height="318" alt="image" src="https://github.com/user-attachments/assets/0ab24804-9e20-4bf1-bf02-e5f6629583b5" />
 
-## About Me
+💼 Experience
+Instructor — Full Stack MERN + AI · HEC Academy (Hafiz Education Center)
 
-- 💻 Full Stack Developer
+Co-instructing a weekend program teaching 20+ students Full Stack Web & App Development and Agentic AI, from fundamentals to 6 live deployed projects.
 
-- 📱 React Native Developer
+Full Stack Developer & Sales · Webx (eCommerce)
 
-- 🤖 AI Integrations
+Built e-commerce themes on the Webx platform as a Full Stack Developer, alongside a sales role covering merchant onboarding.
 
-- 🎓 University Student
+Frontend Developer · SMIT Bootcamp
 
-- 🚀 Founder of SolutionStack
+Worked within a team as a Frontend Developer during SMIT's Web & App Development bootcamp — first hands-on team-based development experience.
 
-- ✈️ Aviation Enthusiast
+Freelance Client Work · Qatar, Dubai & Local Clients
 
-- 🌱 Always building something new
-
-<------------------------------------------------------->
+Delivered projects for international clients (Qatar-based Grbuu Consultancy, a Dubai-based WordPress project) and local businesses — from full builds to product management on live sites.
 
 
 
