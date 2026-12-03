@@ -1,55 +1,88 @@
-<img width="1024" height="318" alt="image" src="https://github.com/user-attachments/assets/0ab24804-9e20-4bf1-bf02-e5f6629583b5" />
-
-💼 Experience
-Instructor — Full Stack MERN + AI · HEC Academy (Hafiz Education Center)
-
-Co-instructing a weekend program teaching 20+ students Full Stack Web & App Development and Agentic AI, from fundamentals to 6 live deployed projects.
-
-Full Stack Developer & Sales · Webx (eCommerce)
-
-Built e-commerce themes on the Webx platform as a Full Stack Developer, alongside a sales role covering merchant onboarding.
-
-Frontend Developer · SMIT Bootcamp
-
-Worked within a team as a Frontend Developer during SMIT's Web & App Development bootcamp — first hands-on team-based development experience.
-
-Freelance Client Work · Qatar, Dubai & Local Clients
-
-Delivered projects for international clients (Qatar-based Grbuu Consultancy, a Dubai-based WordPress project) and local businesses — from full builds to product management on live sites.
 
 
+\<h1 align="center">Adnan Muhammad Sharif\</h1>
 
-<p align="center">
+\<p align="center">   \<strong>Founder & CEO at Solution Stack · Full-Stack Developer\</strong> \</p>
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,js,html,css,tailwind,git,github,vscode,figma,vercel"/>
+\<p align="center">   Building modern web applications, AI-powered products, and practical digital solutions. \</p>
 
-</p>
+---
 
+## About Me
 
+I'm a Full-Stack Developer and technology entrepreneur passionate about building useful digital products and solving real-world problems through technology.
 
+Currently leading **Solution Stack**, where I focus on modern web development, mobile applications, and AI-powered solutions.
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=adnanmk4&theme=tokyo-night"/>
-  
+I also work in IT education, helping students develop practical skills through hands-on projects and real-world learning.
 
+## Experience
 
+### Instructor — Full-Stack MERN & AI
 
-## 🔥 Currently Building
+**HEC Academy (Hafiz Education Center)**
 
-🚀 SolutionStack
+Co-instructing a weekend development program for 20+ students, covering Full-Stack Web & App Development and Agentic AI. Guiding students from fundamentals to building and deploying six practical projects.
 
-An agency focused on building modern websites, mobile apps, and AI-powered solutions that help businesses grow.
+### Full-Stack Developer & Sales
 
-<p align="center">
+**WebX — eCommerce**
 
-<img src="https://streak-stats.demolab.com?user=adnanmk4&theme=tokyonight&hide_border=true"/>
+Worked on eCommerce theme customization and platform development, alongside merchant onboarding and sales responsibilities.
 
-</p>
+### Frontend Developer
 
-## 💭 Philosophy
+**SMIT Bootcamp**
+
+Collaborated within a development team during SMIT's Web & App Development bootcamp, gaining practical experience in frontend development and team-based workflows.
+
+### Freelance Developer
+
+**International & Local Client Projects**
+
+Delivered web development and digital solutions for international and local clients, including Grbuu Consultancy (Qatar), a Dubai-based WordPress project, and local businesses. Experience includes full website development and product management on live websites.
+
+---
+
+## Tech Stack
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=js,react,nextjs,nodejs,express,mongodb,html,css,tailwind,git,github,vscode,figma,vercel](https://skillicons.dev/icons?i=js,react,nextjs,nodejs,express,mongodb,html,css,tailwind,git,github,vscode,figma,vercel)" />
+\</p>
+
+## Currently Building
+
+### Solution Stack
+
+**Founder & CEO**
+
+Building a digital solutions initiative focused on modern websites, mobile applications, and AI-powered products that help businesses grow.
+
+Focus areas:
+
+- Modern Web & App Development
+- AI Integration & Automation
+- Custom Digital Solutions
+- Practical Software Products
+
+---
+
+## GitHub Activity
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com?user=adnanmk4&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com?user=adnanmk4\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=adnanmk4&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=adnanmk4\&theme=tokyo-night\&hide_border=true)" alt="GitHub Activity Graph" />
+\</p>
+
+---
+
+## Philosophy
 
 > Build things people actually use.
 
-
-⭐ Thanks for visiting!
-
-Let's build something awesome.
+\<p align="center">
+&#x20; Thanks for visiting my profile.
+\</p>
